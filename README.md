@@ -8,7 +8,7 @@ Software Developer • Java • Spring Boot • Python • AI/ML • Deep Learni
   <a href="mailto:gaddamhemanthyadav@gmail.com">📧 gaddamhemanthyadav@gmail.com</a> •
   <a href="https://linkedin.com/in/gaddamhemanthyadav">🔗 LinkedIn</a> •
   <a href="https://github.com/HemanthGHY">💻 GitHub</a> •
-  <a href="https://portfolio-2zivcfinj-haamanth.vercel.app/">🌐 Portfolio</a>
+  <a href="https://portfolio-lac-five-11.vercel.app/">🌐 Portfolio</a>
 </p>
 
 ---
